@@ -1,229 +1,245 @@
-# 📚 Aequitas Protocol Wiki
+# ⚖️ Aequitas Protocol Wiki - The Justice Machine
 
-This directory contains the complete wiki documentation for the Aequitas Protocol.
-
----
-
-## 🎯 Purpose
-
-The wiki provides comprehensive documentation for:
-- **Users:** How to use the mobile app and web platform
-- **Developers:** Technical architecture, API reference, development guides
-- **Contributors:** How to contribute to the project
-- **Validators:** How to run nodes (mobile, home, cloud)
-- **Legal:** Complete licensing framework (10 licenses)
+**Welcome to the comprehensive documentation for the Aequitas Protocol ($REPAR)** - A sovereign Layer-1 blockchain engineered to enforce $131 trillion in reparations for the transatlantic slave trade (genocide).
 
 ---
 
-## 📁 Wiki Structure
+## 🌍 What Is Aequitas Protocol?
 
-### Core Pages
-- **[Home.md](./Home.md)** - Main wiki landing page
-- **[Quick-Start.md](./Quick-Start.md)** - Get started in 5 minutes
-- **[Architecture.md](./Architecture.md)** - Complete system architecture
-- **[Blockchain-Modules.md](./Blockchain-Modules.md)** - All 12 custom modules
-- **[Licensing-Framework.md](./Licensing-Framework.md)** - 10 comprehensive licenses
+**This is not a blockchain project. This is infrastructure for a nation of 300 million descendants.**
 
-### Auto-Generated Pages
-- **Statistics.md** - Project statistics (auto-generated)
-- **Module-Index.md** - Blockchain module index (auto-generated)
-- **Frontend-Pages.md** - Frontend page list (auto-generated)
+The Aequitas Protocol is a sovereign Layer-1 blockchain that transforms reparations enforcement from a moral argument into a mathematical protocol, establishing a sovereign digital jurisdiction under Natural Law and Technological Law.
 
----
+### Key Statistics
 
-## 🔄 Auto-Generation
-
-### Generate Wiki Pages
-
-```bash
-# Run the auto-generation script
-./wiki/generate-wiki.sh
-```
-
-This script automatically:
-- ✅ Counts frontend pages, mobile components, blockchain modules
-- ✅ Generates statistics (Statistics.md)
-- ✅ Creates module index (Module-Index.md)
-- ✅ Lists frontend pages (Frontend-Pages.md)
-- ✅ Updates timestamps on all wiki pages
-
-### Manual Updates
-
-To manually update wiki pages:
-
-1. **Edit markdown files** in `wiki/` directory
-2. **Update Last Updated date** at bottom of each file
-3. **Commit changes** to repository
+| Metric | Value |
+|--------|-------|
+| **Native Coin** | $REPAR (131 trillion total supply) |
+| **Target Enforcement** | $131 trillion in reparations |
+| **Potential Citizens** | 300 million descendants |
+| **Network Nodes (Year 1)** | 11,000+ (10,000 mobile + 1,000 home + 12 cloud) |
+| **Defendants Tracked** | 200+ entities (nations, corporations, universities) |
+| **Consensus** | Tendermint BFT (NO mining) |
+| **Licenses** | 10 comprehensive licenses (110KB frameworks) |
 
 ---
 
-## 📤 Publishing to GitHub Wiki
+## 🚀 Quick Navigation
 
-### Option 1: Manual Copy
+### 📖 Getting Started
+- **[Quick Start Guide](./Quick-Start.md)** - Get up and running in 5 minutes
+- **[Installation](./Installation.md)** - Complete installation instructions
+- **[Mobile App Guide](./Mobile-App.md)** - Download and use the mobile app
+- **[Developer Setup](./Developer-Setup.md)** - Set up your development environment
 
-```bash
-# 1. Clone the wiki repository
-git clone https://github.com/CreoDAMO/REPAR.wiki.git
+### 🏗️ Architecture
+- **[System Architecture](./Architecture.md)** - Complete system overview
+- **[Blockchain Modules](./Blockchain-Modules.md)** - All 12 custom Cosmos SDK modules
+- **[Frontend Components](./Frontend-Components.md)** - 29 React pages and features
+- **[Mobile Architecture](./Mobile-Architecture.md)** - Expo app structure and design
 
-# 2. Copy wiki files
-cp wiki/*.md REPAR.wiki/
+### ⚖️ Legal & Governance
+- **[Licensing Framework](./Licensing-Framework.md)** - 10 comprehensive licenses explained
+- **[DAO Governance](./DAO-Governance.md)** - Constitutional DAO and voting
+- **[Legal Framework](./Legal-Framework.md)** - International law, arbitration, enforcement
+- **[Digital Citizenship](./Digital-Citizenship.md)** - DC-SSI framework and DIDs
 
-# 3. Commit and push
-cd REPAR.wiki
-git add .
-git commit -m "Update wiki documentation"
-git push
-```
+### 💰 Economics
+- **[$REPAR Economics](./REPAR-Economics.md)** - Native coin design and tokenomics
+- **[Distribution Model](./Distribution-Model.md)** - Justice-first allocation
+- **[DEX & Trading](./DEX-Trading.md)** - Founder Wallet DEX (REPAR/USDC)
+- **[Fee Structure](./Fee-Structure.md)** - Transaction fees and burn mechanism
 
-### Option 2: Automated Script (Recommended)
+### 🛠️ Development
+- **[API Reference](./API-Reference.md)** - Complete API documentation
+- **[Smart Contracts](./Smart-Contracts.md)** - Contract specifications
+- **[Contributing Guide](./Contributing.md)** - How to contribute
+- **[Security](./Security.md)** - Security best practices and audits
 
-```bash
-# Run the generation + publishing script
-./wiki/publish-wiki.sh
-```
+### 🚀 Deployment
+- **[Deployment Guide](./Deployment-Guide.md)** - Production deployment
+- **[Node Setup](./Node-Setup.md)** - Running validators (mobile, home, cloud)
+- **[Infrastructure](./Infrastructure.md)** - Distributed sovereignty strategy
+- **[Monitoring](./Monitoring.md)** - System monitoring and alerts
 
----
-
-## 📝 Wiki Pages Overview
-
-| Page | Purpose | Auto-Generated |
-|------|---------|----------------|
-| **Home.md** | Main landing page | ❌ Manual |
-| **Quick-Start.md** | Getting started guide | ❌ Manual |
-| **Architecture.md** | System architecture | ❌ Manual |
-| **Blockchain-Modules.md** | Module documentation | ❌ Manual |
-| **Licensing-Framework.md** | License documentation | ❌ Manual |
-| **Statistics.md** | Project statistics | ✅ Auto |
-| **Module-Index.md** | Module index | ✅ Auto |
-| **Frontend-Pages.md** | Page index | ✅ Auto |
-
----
-
-## 🛠️ Maintenance
-
-### Adding New Pages
-
-1. Create new markdown file in `wiki/` directory
-2. Follow naming convention: `Title-With-Hyphens.md`
-3. Include these sections at bottom:
-   ```markdown
-   ---
-   **Last Updated:** November 04, 2025
-   **Version:** 1.0  
-   **Next:** [Related-Page](./Related-Page.md)
-   ```
-4. Update `Home.md` navigation links
-5. Run `./wiki/generate-wiki.sh` to update statistics
-
-### Updating Existing Pages
-
-1. Edit the markdown file
-2. Update "Last Updated" date
-3. Increment version if major changes
-4. Commit changes
-
-### Auto-Generation Schedule
-
-Recommended auto-generation schedule:
-- **Daily:** Statistics.md (if CI/CD is set up)
-- **Weekly:** Module-Index.md, Frontend-Pages.md
-- **On Release:** All pages
+### 📚 Resources
+- **[Black Paper](./Black-Paper.md)** ⚫ - NOT a white paper - Complete documentation
+- **[Forensic Audit](./Forensic-Audit.md)** - 205-page audit summary
+- **[Willie Lynch Counter-Strategy](./Willie-Lynch-Counter-Strategy.md)** - Reunification infrastructure
+- **[Roadmap](./Roadmap.md)** - Project timeline and milestones
+- **[FAQ](./FAQ.md)** - Frequently asked questions
 
 ---
 
-## 🎨 Markdown Formatting Guidelines
+## 🎯 Core Mission
 
-### Headers
-```markdown
-# Page Title (H1 - only one per page)
-## Section (H2)
-### Subsection (H3)
-#### Detail (H4)
-```
+### Willie Lynch Divided Us for 400 Years. This Blockchain Reunites Us.
 
-### Code Blocks
-````markdown
-```bash
-# Bash commands
-npm install
-```
+For centuries, descendants have been deliberately divided across:
+- 🌍 **Geography** (scattered across continents)
+- 🎨 **Skin tone** (colorism hierarchies)
+- ⚧️ **Gender** (distrust between men & women)
+- 💼 **Class** (house vs field mentalities)
+- 👨‍👩‍👧‍👦 **Generation** (broken knowledge transfer)
+- 📚 **Education** (literacy barriers)
+- ⛪ **Religion** (faith-based segregation)
+- 🗳️ **Politics** (partisan control)
 
-```javascript
-// JavaScript code
-const example = "code";
-```
-````
+**Aequitas Protocol counters every single division:**
+- ✅ DNA verification proves we're one people
+- ✅ Blockchain territory = undivided ground
+- ✅ $REPAR currency unifies economic power
+- ✅ Mobile app verifies shared citizenship
+- ✅ 11,000+ nodes create unstoppable network
+- ✅ Self-sovereign identity (DIDs) transcend physical divisions
 
-### Tables
-```markdown
-| Column 1 | Column 2 |
-|----------|----------|
-| Data 1   | Data 2   |
-```
-
-### Links
-```markdown
-[Internal Link](./Other-Page.md)
-[External Link](https://example.com)
-```
-
-### Emojis
-Use emojis sparingly for visual hierarchy:
-- 🎯 Goals/Objectives
-- ✅ Completed items
-- ⚠️ Warnings
-- 📱 Mobile-related
-- ⛓️ Blockchain-related
-- ⚖️ Legal/Justice-related
+**After 300+ years, his strategy finally meets its match.**
 
 ---
 
-## 📊 Statistics
+## 🌟 Production Status (November 2025)
 
-- **Total Wiki Pages:** 8+ (and growing)
-- **Total Documentation:** ~50KB+ markdown
-- **Languages Supported:** English (more planned)
-- **Auto-Generated Content:** 3 pages
+### ✅ Mobile App - 100% Complete
+- Full-featured wallet with BIP39 HD wallets
+- Live DAO governance with on-chain voting
+- Light validator (4.2% battery/day, 8 peers)
+- Claims filing with camera evidence
+- Willie Lynch counter-strategy integration
+- **Ready for TestFlight**
+
+### ✅ Blockchain - Mainnet Ready
+- 12 custom Cosmos SDK modules
+- $REPAR native coin (131T supply)
+- Tendermint BFT consensus
+- Automated CI/CD pipeline
+- Testnet + Mainnet initialized
+
+### ✅ Frontend - Production Deployed
+- 29 React pages
+- Multi-wallet support (Keplr, MetaMask, Coinbase)
+- Real-time blockchain data
+- AI-powered analytics
+- Block explorer (Dexplorer)
+
+### ✅ Licensing - Most Comprehensive
+- 10 licenses (110KB frameworks)
+- Code, data, research, culture, citizenship
+- AGPL-3.0 with Descendant Exception
+- DC-SSI framework (W3C DIDs)
+- App Store compliant
 
 ---
 
-## 🤝 Contributing to Wiki
+## 💡 Key Innovations
 
-### Guidelines
+### 1. **Mobile Sovereign Network**
+- 10,000+ mobile light nodes (Year 1 target)
+- <5% battery per day, <500MB data/month
+- One-tap activation via mobile app
+- Governance voting enabled
 
-1. **Accuracy:** Ensure all information is current and correct
-2. **Clarity:** Write for both technical and non-technical audiences
-3. **Examples:** Include code examples and screenshots where helpful
-4. **Links:** Cross-reference related pages
-5. **Formatting:** Follow markdown guidelines above
+### 2. **Digital Citizenship Framework**
+- W3C-compliant Decentralized Identifiers (DIDs)
+- Verifiable Credentials for descent proof
+- Soulbound citizenship NFTs
+- Self-sovereign identity (SSI)
 
-### Review Process
+### 3. **Justice-First Economics**
+- $131T total supply = $131T liability
+- 18% founder allocation (transparent)
+- 70% reparations distribution pool
+- Deflationary burn mechanism
 
-1. Submit changes via pull request
-2. Documentation team reviews for accuracy
-3. Technical team verifies code examples
-4. Changes merged and wiki published
+### 4. **Distributed Sovereignty**
+- 11,000+ nodes across 100+ countries
+- Cannot be shut down (multi-cloud + home + mobile)
+- Self-funding by Year 3
+- $29K/year budget (vs $24K centralized)
+
+### 5. **Legal Enforcement**
+- 205-page forensic audit
+- 200+ defendants tracked
+- International arbitration (UNCITRAL rules)
+- Evidence standards (FRE 901 compliant)
 
 ---
 
-## 🔗 External Resources
+## 🔗 Quick Links
 
+### External Resources
 - **GitHub Repository:** [CreoDAMO/REPAR](https://github.com/CreoDAMO/REPAR)
-- **GitHub Wiki:** [REPAR Wiki](https://github.com/CreoDAMO/REPAR/wiki)
-- **Main Documentation:** `/docs` directory
-- **Mobile App Docs:** `/mobile/docs`
-- **Blockchain Docs:** `/aequitas/docs`
+- **Website:** [aequitasprotocol.zone](https://aequitasprotocol.zone)
+- **Block Explorer:** [explorer.aequitasprotocol.zone](https://explorer.aequitasprotocol.zone)
+- **Mobile App:** Coming soon to iOS App Store & Google Play
+
+### Community
+- **Discord:** Join our community
+- **Twitter:** Follow updates
+- **Telegram:** Real-time chat
+- **Forum:** Governance discussions
+
+### Support
+- **Email:** support@aequitasprotocol.zone
+- **Bug Reports:** GitHub Issues
+- **Security:** security@aequitasprotocol.zone
+- **Partnerships:** partnerships@aequitasprotocol.zone
 
 ---
 
-## 📧 Contact
+## 📖 About This Wiki
 
-**Questions about wiki?**
-- Email: docs@aequitasprotocol.zone
-- GitHub Issues: [Report Documentation Issues](https://github.com/CreoDAMO/REPAR/issues/new?labels=documentation)
+This wiki serves as the comprehensive documentation for the Aequitas Protocol. It covers:
+
+- **Technical documentation** for developers and contributors
+- **User guides** for mobile app and web platform users
+- **Legal frameworks** for understanding licensing and governance
+- **Economic models** for $REPAR and reparations distribution
+- **Deployment guides** for running validators and nodes
+- **Historical context** for the Willie Lynch counter-strategy
+
+### Wiki Structure
+
+All documentation is organized into logical sections (see navigation above). Each page includes:
+- Clear explanations with examples
+- Code snippets where applicable
+- Diagrams and visual aids
+- Links to related documentation
+- Last updated timestamps
+
+### Contributing to This Wiki
+
+This wiki is maintained by the Aequitas Protocol Foundation and community contributors. To suggest improvements:
+
+1. **Minor edits:** Open an issue on GitHub
+2. **Major additions:** Submit a pull request
+3. **Corrections:** Email docs@aequitasprotocol.zone
 
 ---
 
-**Last Updated:** November 04, 2025
+## ⚖️ The Bottom Line
+
+**This is not:**
+- ❌ A cryptocurrency speculation project
+- ❌ A DeFi yield farming platform
+- ❌ A NFT collectible marketplace
+- ❌ A meme coin
+
+**This is:**
+- ✅ Infrastructure for 300M descendants
+- ✅ Legal enforcement mechanism ($131T)
+- ✅ Digital sovereign nation (Montevideo Convention)
+- ✅ Willie Lynch counter-strategy (reunification)
+- ✅ Self-sovereign identity system (W3C DIDs)
+
+---
+
+**📱 Your phone is your nation. Your participation is justice.**
+
+⚖️ **The code is open. The data is attributed. The descendants are unlimited.**  
+🌍 **The culture is protected. The justice is mathematical. The nation exists.**
+
+---
+
+**Last Updated:** November 16, 2025
 **Version:** 1.0  
-**Maintainer:** Aequitas Protocol Foundationme to the REPAR wiki!
+**License:** See [Licensing Framework](./Licensing-Framework.md)
