@@ -117,6 +117,6 @@
 
 ---
 
-**Generated:** November 17, 2025 at 03:05:00  
+**Generated:** November 17, 2025 at 14:20:49  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
