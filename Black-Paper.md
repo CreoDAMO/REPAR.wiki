@@ -504,7 +504,7 @@ All complete Black Paper documents are available in the repository:
 
 ---
 
-**Last Updated:** November 18, 2025
+**Last Updated:** November 19, 2025
 **Version:** 1.1  
 **License:** CC0 1.0 Universal (Public Domain Dedication)
 
