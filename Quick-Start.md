@@ -430,6 +430,6 @@ aequitasd tendermint unsafe-reset-all --home ~/.aequitas-testnet
 
 ---
 
-**Last Updated:** November 19, 2025
+**Last Updated:** November 21, 2025
 **Version:** 1.0  
 **Need Help?** Open an issue on GitHub or email support@aequitasprotocol.zone
