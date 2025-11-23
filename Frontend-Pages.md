@@ -4,7 +4,12 @@
 
 ---
 
-## Page List (29 Total)
+## Page List (30 Total)
+
+### ConcentratedAudit
+
+**File:** `frontend/src/pages/ConcentratedAudit.jsx`
+**Route:** `/concentratedaudit` (estimated)
 
 ### InvestorDashboard
 
@@ -154,4 +159,4 @@
 ---
 
 **Last Updated:** November 23, 2025  
-**Total Pages:** 29
+**Total Pages:** 30

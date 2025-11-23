@@ -7,7 +7,7 @@
 ## 📦 Codebase Metrics
 
 ### Frontend
-- **Pages:** 29 React components
+- **Pages:** 30 React components
 - **Framework:** React 19, Vite 7, Tailwind CSS 3
 - **Lines of Code:** ~15,000+ (estimated)
 
@@ -34,7 +34,7 @@
 
 ```bash
 # Calculate repository size
-310M	.
+311M	.
 ```
 
 ---
@@ -117,6 +117,6 @@
 
 ---
 
-**Generated:** November 23, 2025 at 00:28:36  
+**Generated:** November 23, 2025 at 17:04:37  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
