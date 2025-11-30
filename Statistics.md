@@ -34,7 +34,7 @@
 
 ```bash
 # Calculate repository size
-312M	.
+314M	.
 ```
 
 ---
@@ -117,6 +117,6 @@
 
 ---
 
-**Generated:** November 30, 2025 at 15:49:06  
+**Generated:** November 30, 2025 at 17:32:41  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
