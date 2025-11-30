@@ -475,6 +475,6 @@ Each module includes:
 
 ---
 
-**Last Updated:** November 29, 2025
+**Last Updated:** November 30, 2025
 **Version:** 1.0  
 **Next:** [API Reference](./API-Reference.md) | [Smart Contracts](./Smart-Contracts.md)
