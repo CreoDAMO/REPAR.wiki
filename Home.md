@@ -240,6 +240,6 @@ This wiki is maintained by the Aequitas Protocol Foundation and community contri
 
 ---
 
-**Last Updated:** November 30, 2025
+**Last Updated:** December 03, 2025
 **Version:** 1.0  
 **License:** See [Licensing Framework](./Licensing-Framework.md)
