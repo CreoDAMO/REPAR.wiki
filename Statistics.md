@@ -24,7 +24,7 @@
 - **Lines of Code:** ~25,000+ (estimated)
 
 ### Documentation
-- **Documentation Files:** 125
+- **Documentation Files:** 126
 - **Wiki Pages:** 10
 - **Total Docs Size:** ~500KB+
 
@@ -117,6 +117,6 @@
 
 ---
 
-**Generated:** December 07, 2025 at 02:00:06  
+**Generated:** December 07, 2025 at 11:33:39  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
