@@ -24,7 +24,7 @@
 - **Lines of Code:** ~25,000+ (estimated)
 
 ### Documentation
-- **Documentation Files:** 127
+- **Documentation Files:** 0
 - **Wiki Pages:** 10
 - **Total Docs Size:** ~500KB+
 
@@ -34,7 +34,7 @@
 
 ```bash
 # Calculate repository size
-346M	.
+340M	.
 ```
 
 ---
@@ -117,6 +117,6 @@
 
 ---
 
-**Generated:** December 07, 2025 at 11:57:41  
+**Generated:** December 07, 2025 at 12:29:26  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
