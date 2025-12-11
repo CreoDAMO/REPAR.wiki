@@ -6,6 +6,10 @@
 
 ## Custom Cosmos SDK Modules
 
+### x/adns
+
+**Location:** `aequitas/x/adns`
+
 ### x/agentkit
 
 **Location:** `aequitas/x/agentkit`
@@ -58,4 +62,4 @@
 ---
 
 **Last Updated:** December 11, 2025  
-**Total Modules:** 12
+**Total Modules:** 13

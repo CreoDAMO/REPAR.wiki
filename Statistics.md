@@ -18,7 +18,7 @@
 - **Status:** Production-ready
 
 ### Blockchain
-- **Custom Modules:** 12
+- **Custom Modules:** 13
 - **Language:** Go 1.23+
 - **Framework:** Cosmos SDK v0.50.x
 - **Lines of Code:** ~25,000+ (estimated)
@@ -34,7 +34,7 @@
 
 ```bash
 # Calculate repository size
-340M	.
+341M	.
 ```
 
 ---
@@ -85,10 +85,11 @@
 - **Native Coin:** $REPAR
 - **Total Supply:** 131 trillion
 - **Consensus:** Tendermint BFT
-- **Custom Modules:** 12
+- **Custom Modules:** 13
 - **Validators:** 11,000+ (target Year 1)
 
 ### Module Breakdown
+- x/adns
 - x/agentkit
 - x/claims
 - x/defendant
@@ -117,6 +118,6 @@
 
 ---
 
-**Generated:** December 11, 2025 at 12:49:49  
+**Generated:** December 11, 2025 at 16:37:48  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
