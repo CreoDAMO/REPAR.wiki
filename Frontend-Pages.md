@@ -4,7 +4,7 @@
 
 ---
 
-## Page List (31 Total)
+## Page List (32 Total)
 
 ### ConcentratedAudit
 
@@ -25,6 +25,11 @@
 
 **File:** `frontend/src/pages/SovereignDocuments.jsx`
 **Route:** `/sovereigndocuments` (estimated)
+
+### ADNSDashboard
+
+**File:** `frontend/src/pages/ADNSDashboard.jsx`
+**Route:** `/adnsdashboard` (estimated)
 
 ### Dashboard
 
@@ -163,5 +168,5 @@
 
 ---
 
-**Last Updated:** December 10, 2025  
-**Total Pages:** 31
+**Last Updated:** December 11, 2025  
+**Total Pages:** 32

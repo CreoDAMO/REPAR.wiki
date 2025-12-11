@@ -1,13 +1,13 @@
 # 📊 Project Statistics
 
-**Last Updated:** December 10, 2025
+**Last Updated:** December 11, 2025
 
 ---
 
 ## 📦 Codebase Metrics
 
 ### Frontend
-- **Pages:** 31 React components
+- **Pages:** 32 React components
 - **Framework:** React 19, Vite 7, Tailwind CSS 3
 - **Lines of Code:** ~15,000+ (estimated)
 
@@ -117,6 +117,6 @@
 
 ---
 
-**Generated:** December 10, 2025 at 04:26:54  
+**Generated:** December 11, 2025 at 12:49:49  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
