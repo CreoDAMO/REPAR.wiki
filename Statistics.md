@@ -118,6 +118,6 @@
 
 ---
 
-**Generated:** December 11, 2025 at 19:56:21  
+**Generated:** December 11, 2025 at 23:38:08  
 **Script:** generate-wiki.sh  
 **Version:** 1.0
